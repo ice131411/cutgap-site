@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141C2E"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="waveL" x1="20" y1="24" x2="54" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="waveR" x1="74" y1="24" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="url(#bg)" stroke="#2A3752" stroke-width="2.5"/>
+  <!-- Left speech waveform -->
+  <rect x="20" y="50" width="8" height="28" rx="4" fill="url(#waveL)"/>
+  <rect x="33" y="34" width="8" height="60" rx="4" fill="url(#waveL)"/>
+  <rect x="46" y="42" width="8" height="44" rx="4" fill="url(#waveL)"/>
+  <!-- Trimmed silence gap indicator -->
+  <rect x="59" y="58" width="10" height="12" rx="4" fill="#EF4444" fill-opacity="0.45"/>
+  <!-- Right speech waveform -->
+  <rect x="74" y="38" width="8" height="52" rx="4" fill="url(#waveR)"/>
+  <rect x="87" y="28" width="8" height="72" rx="4" fill="url(#waveR)"/>
+  <rect x="100" y="46" width="8" height="36" rx="4" fill="url(#waveR)"/>
+  <!-- Precision razor cut line -->
+  <line x1="64" y1="18" x2="64" y2="110" stroke="url(#blade)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polygon points="58,14 70,14 64,23" fill="#FFFFFF"/>
+</svg>
